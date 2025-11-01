@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temas de Cálculo</title>
+    <link rel="stylesheet" href="diseño.css"> <!-- Usando el mismo archivo CSS -->
+</head>
+<body>
+    <header>
+        <h1>🔑 Integración por Sustitución</h1>
+    </header>
+    
+    <section>
+    <p>
+        La <strong>integración por sustitución</strong> es un método que permite simplificar 
+        una integral al realizar un cambio de variable. Su objetivo principal es transformar 
+        la integral original en otra más sencilla de resolver.
+    </p>
+
+    <h3>📘 Conceptos Fundamentales:</h3>
+    <ul>
+        <li><strong>Identificar la parte complicada de la integral:</strong> Generalmente se escoge 
+            una función interna (<em>u</em>) que simplifique la expresión.</li>
+        <li><strong>Cambio de variable:</strong> Se define <code>u = g(x)</code>, donde 
+            <code>g(x)</code> es una parte de la integral.</li>
+        <li><strong>Diferencial:</strong> Se calcula <code>du = g'(x) dx</code>, 
+            lo que permite sustituir <code>dx</code> en la integral.</li>
+        <li><strong>Reescribir la integral:</strong> Con los cambios, la integral se transforma 
+            en términos de <code>u</code>.</li>
+        <li><strong>Resolver la integral en u:</strong> Se integra de forma más sencilla.</li>
+        <li><strong>Volver a la variable original:</strong> Finalmente se sustituye <code>u</code> 
+            por la expresión inicial.</li>
+    </ul>
+
+    <div class="ejemplo">
+        <h3>📌 Ejemplo:</h3>
+        <p>
+            Resolver <code>∫ 2x·cos(x²) dx</code>
+        </p>
+        <ol>
+            <li>Sea <code>u = x²</code></li>
+            <li>Entonces <code>du = 2x dx</code></li>
+            <li>La integral se convierte en: <code>∫ cos(u) du</code></li>
+            <li>Resultado: <code>sin(u) + C</code></li>
+            <li>Volviendo a la variable original: <code>sin(x²) + C</code></li>
+        </ol>
+        <h3>📌 Ejemplo 2:</h3>
+         <img src="imagenes/sustitucion.jpg" alt="Descripción de la imagen" width="400px">
+        
+    </div>
+</section>
+</ul>
+        
+    <ul>   
+         <li><a href="corto2.html" class="boton-tarea"> Parcial Corto Semana 2</a></li>
+    </ul>
+    </section>
+    <section class="hero">
+        
+       
+    </section>
+    
+    <nav>
+        <ul>
+            <li><a href="temas.html" class="boton-regresar"> click Regresar al inicio</a></li>
+        </ul>
+    </nav>
+    
+    <footer>
+        <p>Derechos de autor © 2025 - Karla Palax</p>
+    </footer>
+</body>
+</html>

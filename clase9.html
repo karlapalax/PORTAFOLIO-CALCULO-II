@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temas de Cálculo</title>
+    <link rel="stylesheet" href="diseño.css"> <!-- Usando el mismo archivo CSS -->
+</head>
+<body>
+    <header>
+        <h1>Geometria del Espacio</h1>
+    </header>
+    
+      <section>
+        <h2>1) Sistemas de Coordenadas Tridimensionales</h2>
+        <p>Para ubicar un punto en el plano se usan dos números <strong>(x, y)</strong>, llamados <em>par ordenado</em>. 
+        En cambio, en el espacio se usan tres números <strong>(x, y, z)</strong>, llamados <em>triada</em>.</p>
+
+        <p>Estos puntos se representan a partir de un punto origen y tres ejes coordenados perpendiculares entre sí: 
+        los ejes <strong>X, Y y Z</strong>. Estos ejes forman los tres planos coordenados y dividen el espacio en <strong>ocho octantes</strong>.</p>
+
+        <div class="imagen-centro">
+            <img src="imagenes/imagenes-coordenadas3d.png" alt="Sistema de coordenadas tridimensional" width="300px">
+        </div>
+        <p>La dirección del eje <strong>Z</strong> se determina usando la <em>regla de la mano derecha</em>.</p>
+    </section>
+
+    <section>
+        <h2>2) Distancia en el Espacio</h2>
+        <p>La distancia entre dos puntos <strong>P₁(x₁, y₁, z₁)</strong> y <strong>P₂(x₂, y₂, z₂)</strong> se obtiene con la fórmula:</p>
+        <div class="formula">
+            <img src="imagenes/form3d.png" alt="Fórmula de la distancia en el espacio" width="350px">
+        </div>
+
+        <div class="example">
+            <strong>Ejemplo:</strong> Calcule la distancia entre <em>P₁(2, -1, 7)</em> y <em>P₂(1, -3, 5)</em>.
+          <div class="formula">
+            <img src="imagenes/ejem3d.png" alt="Fórmula de la distancia en el espacio" width="350px">
+        </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>3) Vectores en el Espacio</h2>
+        <p>Un <strong>vector tridimensional</strong> es una triada ordenada <em>a = (a₁, a₂, a₃)</em> que tiene magnitud y dirección.</p>
+        <ul>
+            <li><strong>Vector entre dos puntos y Magnitud del Vector</strong> 
+                <div class="formula">
+                <img src="imagenes/vector.png" alt="Fórmula del vector entre dos puntos" width="350px">
+           </div>
+            </li>
+            
+        </ul>
+
+        <div class="example">
+            <strong>Ejemplo:</strong> Sea A(2, -3, 4) y B(-2, 1, 1).
+            <div class="small">AB = (-4, 4, -3)</div>
+            <div class="result">|AB| = 6.4</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>4) Vectores Canónicos y Unitarios</h2>
+        <p>Todo vector puede expresarse en términos de los vectores básicos <em>i, j, k</em>:</p>
+        <div class="formula">
+            <img src="imagenes/veccan.png" alt="Vector en forma canónica" width="350px">
+        </div>
+
+        <p>El <strong>vector unitario</strong> tiene longitud 1 y se obtiene dividiendo el vector entre su magnitud:</p>
+        <div class="formula">
+            <img src="imagenes/vecun.png" alt="Vector unitario" width="350px">
+        </div>
+
+        <div class="example">
+            <strong>Ejemplo:</strong> Para a = 2i − j − 2k:
+            <div class="result">u = (1/3)(2i − j − 2k)</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>5) Operaciones con Vectores</h2>
+        <p>Las operaciones básicas entre vectores incluyen suma y multiplicación por un escalar.</p>
+        <div class="example">
+            <strong>Ejemplo:</strong> Si a = i + 2j − 3k y b = 4i + 7k,
+            <pre class="small">2a + 3b = 14i + 4j + 15k</pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>6) Producto Punto (o Escalar)</h2>
+        <p>El <strong>producto punto</strong> entre dos vectores a y b se define como:</p>
+        <div class="formula">
+            <img src="imagenes/prod2p.png" alt="Producto punto entre vectores" width="220px">
+        </div>
+        <p>El resultado es un número real (escalar), no un vector.  
+        Si <strong>a · b = 0</strong>, los vectores son <strong>ortogonales</strong>.</p>
+
+        <div class="example">
+            <strong>Ejemplo — Trabajo:</strong>  
+            Un cajón se arrastra 8 m con una fuerza de 20 N a 25° con respecto a la rampa.
+            <div class="small">T = F · x · cos(25°)</div>
+            <div class="result">T = 145 J</div>
+        </div>
+
+        <div class="example">
+            <strong>Ejemplo:</strong> a = 2i − 3j + k, b = i + 6j − 2k  
+            <div class="result">a · b = 12.67</div>
+        </div>
+    </section>
+
+    </ul>
+        
+       
+    <ul>
+    
+         <li><a href="corto9.html" class="boton-tarea"> Parcial Corto Semana 12</a></li>
+    </ul>
+    </section>
+    </section><section class="hero">
+        
+       
+    </section>
+    
+    <nav>
+        <ul>
+            <li><a href="temas.html" class="boton-regresar"> click Regresar al inicio</a></li>
+        </ul>
+    </nav>
+    
+    <footer>
+        <p>Derechos de autor © 2025 - Karla Palax</p>
+    </footer>
+</body>
+</html>

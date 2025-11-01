@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temas de Cálculo</title>
+    <link rel="stylesheet" href="diseño.css"> <!-- Usando el mismo archivo CSS -->
+</head>
+<body>
+    <header>
+        <h1>📖 Integración por Partes</h1>
+    </header>
+    
+<section>
+    <p>
+        La <strong>integración por partes</strong> es un método que se utiliza cuando una integral 
+        es el producto de dos funciones y no puede resolverse directamente. 
+        Está basada en la regla de derivación del producto.
+    </p>
+
+    <h3>📘 Fórmula General:</h3>
+    <p>
+         <img src="imagenes/integracion.jpg" alt="Descripción de la imagen" width="300px">
+        
+    </p>
+
+    <h3>🔑 Conceptos Fundamentales:</h3>
+    <ul>
+        <li><strong>Identificar u y dv:</strong> Se elige <code>u</code> como la función más sencilla 
+            de derivar, y <code>dv</code> como la parte que puede integrarse fácilmente.</li>
+        <li><strong>Calcular du:</strong> Derivar <code>u</code>.</li>
+        <li><strong>Calcular v:</strong> Integrar <code>dv</code>.</li>
+        <li><strong>Aplicar la fórmula:</strong> Sustituir en 
+            <code>∫ u dv = u·v − ∫ v du</code>.</li>
+        <li><strong>Simplificar:</strong> Resolver la nueva integral obtenida.</li>
+    </ul>
+
+    <div class="ejemplo">
+        <h3>📌 Ejemplo:</h3>
+        <p>Resolver <code>∫ x·e<sup>x</sup> dx</code></p>
+        <ol>
+            <li>Sea <code>u = x</code> ⇒ <code>du = dx</code></li>
+            <li><code>dv = e<sup>x</sup> dx</code> ⇒ <code>v = e<sup>x</sup></code></li>
+            <li>Aplicando la fórmula: <code>∫ x·e<sup>x</sup> dx = x·e<sup>x</sup> − ∫ e<sup>x</sup> dx</code></li>
+            <li><code>= x·e<sup>x</sup> − e<sup>x</sup> + C</code></li>
+        </ol>
+        <p><strong>Resultado final:</strong> <code>(x − 1)e<sup>x</sup> + C</code></p>
+        <h3>📌 Ejemplo 2:</h3>
+            <img src="imagenes/ej2.png" alt="Descripción de la imagen" width="500px">
+        
+    </div>
+</section>
+</ul>
+        
+      
+    <ul>     
+         <li><a href="corto3.html" class="boton-tarea"> Parcial Corto Semana 3</a></li>
+    </ul>
+    </section>
+    <section class="hero">
+        
+       
+    </section>
+    
+    <nav>
+        <ul>
+            <li><a href="temas.html" class="boton-regresar"> click Regresar al inicio</a></li>
+        </ul>
+    </nav>
+    
+    <footer>
+        <p>Derechos de autor © 2025 - Karla Palax</p>
+    </footer>
+</body>
+</html>

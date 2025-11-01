@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temas de Cálculo</title>
+    <link rel="stylesheet" href="diseño.css"> <!-- Usando el mismo archivo CSS -->
+</head>
+<body>
+    <header>
+        <h1>Aplicación a la Física y la Ingeniería</h1>
+    </header>
+    
+    <section>
+   <h2>1) Valor promedio de una función</h2>
+<p>El valor promedio de una función <em>f(x)</em> en el intervalo <strong>[a, b]</strong> mide el promedio de los valores de la función en ese intervalo.</p>
+<div class="formula">f<sub>prom</sub> = (1 / (b - a)) · ∫<sub>a</sub><sup>b</sup> f(x) dx</div>
+<div class="example">
+<strong>Ejemplo:</strong> f(x) = 1 + x², en [-1, 2].
+<div class="small">Cálculo:</div>
+<pre class="small">f_prom = (1 / (2 - (-1))) · ∫_{-1}^{2} (1 + x^2) dx</pre>
+<div class="result">Resultado: f_prom = 2</div>
+</div>
+
+
+<h2>2) Teorema del valor medio para integrales</h2>
+<p>Si f es continua en [a,b], existe c en [a,b] tal que:</p>
+<div class="formula">∫<sub>a</sub><sup>b</sup> f(x) dx = f(c) · (b - a)</div>
+<p class="small">En el ejemplo anterior se obtiene c = 1 porque f(c) = 2 y b - a = 3.</p>
+
+
+<h2>3) Trabajo en física (cuando la fuerza varía)</h2>
+<p>Si una fuerza variable f(x) actúa a lo largo del eje x desde a hasta b, el trabajo realizado se calcula con la integral:</p>
+<img src="imagenes/formT.png" alt="Descripción de la imagen" width="200px">
+         
+<p>Si la fuerza depende de masa, gravedad o densidad, se sustituyen las expresiones correspondientes y se integra en el intervalo deseado.</p>
+
+
+<img src="imagenes/trabaj.jpg" alt="Descripción de la imagen" width="400px">
+  
+<br>
+
+<div class="example">
+<strong>Ejemplo — Resorte (Ley de Hooke):</strong>
+</div>
+<img src="imagenes/ejeTR.jpg" alt="Descripción de la imagen" width="400px">
+
+
+
+
+<h2>4) Volúmenes por revolución</h2>
+<p>Al girar una región alrededor de un eje se forman sólidos cuyo volumen se calcula integrando el área de discos o anillos.</p>
+<div class="example">
+<strong>Ejemplo (región entre y = x² y y = x girada alrededor del eje Y):</strong>
+<div class="small">Se obtiene el volumen integrando desde y=0 hasta y=1 el área resultante.</div>
+<div class="result">Volumen ≈ 0.52 unidades³</div>
+</div>
+
+ 
+      
+    <ul>
+   
+         <li><a href="corto7.html" class="boton-tarea"> Parcial Corto Semana 8</a></li>
+    </ul>
+    </section>
+    <section class="hero">
+        
+       
+    </section>
+    
+    <nav>
+        <ul>
+            <li><a href="temas.html" class="boton-regresar"> click Regresar al inicio</a></li>
+        </ul>
+    </nav>
+    
+    <footer>
+        <p>Derechos de autor © 2025 - Karla Palax</p>
+    </footer>
+</body>
+</html>
